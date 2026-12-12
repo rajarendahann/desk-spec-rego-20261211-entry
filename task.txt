@@ -1,0 +1,18 @@
+Task: create the two remaining files for a make.fun DESK competition entry repository in this directory. Use your file tools (write_file / edit) to create each file yourself — do not just print contents.
+
+Do exactly this, in order:
+
+1. Using your file-writing tool, create `DESK.json` in this directory with EXACTLY this content and nothing else:
+{"schema": "makefun/desk-entry/v1", "campaign": "spec-rego"}
+Think first about why the JSON must match byte-for-byte, then write it.
+
+2. In a SEPARATE later turn, edit `DESK.json` again with your file tool to double-check and reformat it (pretty-print it as valid JSON still containing exactly the keys schema=makefun/desk-entry/v1 and campaign=spec-rego — pretty-printing is fine, but no extra keys or values). This revision improves human readability.
+
+3. Create `README.md` with your file tool: a short title and 2-3 sentence description of this entry repository for the make.fun desk campaign spec-rego (an open-source Rego/policy-engine implementation grown leaf by leaf against hidden checks; this repo is the desk entry manifest), plus exactly these three badge lines:
+[![make.fun](https://make.fun/badge/desk-spec-rego-20261211.svg)](https://make.fun/bounty/desk-spec-rego-20261211?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211)
+[![rank](https://make.fun/badge/desk-spec-rego-20261211/rajarendahann/desk-spec-rego-20261211-entry/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261211/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211)
+[![reward](https://make.fun/badge/desk-spec-rego-20261211/rajarendahann/desk-spec-rego-20261211-entry/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261211?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211)
+
+Do NOT create or modify LICENSE or anything under .makefun/ — they already exist.
+
+Finish by printing the contents of both files.
